@@ -5,7 +5,9 @@
 
 | 플러그인 | 설치 식별자 | 릴리스 | 저장소 |
 |---|---|---|---|
-| devflow | `devflow@wotjr1649` | `v0.3.1` | [wotjr1649/devflow](https://github.com/wotjr1649/devflow) |
+| devflow | `devflow@wotjr1649` | `v0.5.0` | [wotjr1649/devflow](https://github.com/wotjr1649/devflow) |
+
+설치되는 버전은 두 카탈로그가 가리키는 릴리스 태그입니다. Devflow 저장소의 기본 브랜치에는 다음 후보 변경이 포함될 수 있습니다.
 
 ## 설치
 
@@ -71,7 +73,7 @@ checkout의 미커밋 변경이나 브랜치 분기로 pull이 거부되면 변�
 4. catalog를 commit·push하고 두 호스트에서 실제 원격 설치·업데이트와 설치 파일을 검증한다.
 
 태그·GitHub Release 게시만으로 이 catalog가 바뀌지는 않는다. catalog의 `main`을 갱신하고 플러그인 소스는 릴리스 태그로 고정한다.
-기존 태그는 재작성하지 않는다. devflow의 세부 [릴리스·롤백 계약](https://github.com/wotjr1649/devflow/blob/main/docs/specs/repository.md#릴리스와-롤백)을 따른다.
+기존 태그는 재작성하지 않는다. devflow의 세부 [릴리스·롤백 계약](https://github.com/wotjr1649/devflow/blob/main/docs/specs/repository.md#release-and-rollback)을 따른다.
 
 새 플러그인은 자신의 저장소·릴리스 태그를 가리키는 항목을 두 catalog에 추가하고 이 표를 갱신한다.
 각 플러그인의 버전과 릴리스 시점은 독립적이다. 아직 없는 플러그인의 빈 항목은 만들지 않는다.
