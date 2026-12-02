@@ -7,9 +7,11 @@
     {
       "name": "devflow",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/wotjr1649/devflow.git",
-        "ref": "v0.6.1"
+        "path": "./plugin",
+        "ref": "package-v0.6.2",
+        "sha": "6275892c587c7d79761ddeafb2a788235c03aade"
       },
       "policy": {
         "installation": "AVAILABLE",
