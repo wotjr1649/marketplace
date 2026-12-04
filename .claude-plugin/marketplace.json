@@ -14,8 +14,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wotjr1649/devflow.git",
         "path": "./plugin",
-        "ref": "package-v0.7.1",
-        "sha": "29d4dc880e3dc97876982a670e4bca8c45dbc52e"
+        "ref": "package-v0.8.0",
+        "sha": "b9dff463f62dcccf012e4127848b8fb67856bb25"
       }
     }
   ]
