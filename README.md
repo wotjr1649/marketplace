@@ -6,6 +6,7 @@
 | 플러그인 | 설치 식별자 | 릴리스 | 저장소 |
 |---|---|---|---|
 | devflow | `devflow@wotjr1649` | [최신](https://github.com/wotjr1649/devflow/releases/latest) | [wotjr1649/devflow](https://github.com/wotjr1649/devflow) |
+| membaton | `membaton@wotjr1649` | [최신](https://github.com/wotjr1649/membaton/releases/latest) | [wotjr1649/membaton](https://github.com/wotjr1649/membaton) |
 
 설치되는 버전은 두 카탈로그가 가리키는 릴리스 태그입니다. Devflow 저장소의 기본 브랜치에는 다음 후보 변경이 포함될 수 있습니다.
 

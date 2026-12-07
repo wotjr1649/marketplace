@@ -17,6 +17,17 @@
         "ref": "package-v0.11.0",
         "sha": "f2392ef6c978bb77ba8aaa3c2b32f8366306438c"
       }
+    },
+    {
+      "name": "membaton",
+      "description": "Shared project work memory for Claude Code and Codex through one local MemBaton daemon.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wotjr1649/membaton.git",
+        "path": "plugin/claude",
+        "ref": "v0.1.0",
+        "sha": "c0c4842af7c03bf5d06aa9bf6cef14ec5c9223a5"
+      }
     }
   ]
 }
