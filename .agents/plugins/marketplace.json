@@ -10,8 +10,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wotjr1649/devflow.git",
         "path": "./plugin",
-        "ref": "package-v0.19.0",
-        "sha": "a76b00c2bfd5c8aee44643a9d663fbf14a9ed203"
+        "ref": "package-v0.20.0",
+        "sha": "b2295271e20b39b09bd85353b50f699b12c33a1b"
       },
       "policy": {
         "installation": "AVAILABLE",
