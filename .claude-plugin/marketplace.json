@@ -25,8 +25,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wotjr1649/membaton.git",
         "path": "plugin/claude",
-        "ref": "v0.18.1",
-        "sha": "54a19c4753e1cb81d195b023668e30cee67a6612"
+        "ref": "v0.18.2",
+        "sha": "4548b20c0ad392d5c46c7ff1bdfe60fa40ceb0b8"
       }
     }
   ]
