@@ -7,6 +7,7 @@
 |---|---|---|---|
 | devflow | `devflow@wotjr1649` | [최신](https://github.com/wotjr1649/devflow/releases/latest) | [wotjr1649/devflow](https://github.com/wotjr1649/devflow) |
 | membaton | `membaton@wotjr1649` | [최신](https://github.com/wotjr1649/membaton/releases/latest) | [wotjr1649/membaton](https://github.com/wotjr1649/membaton) |
+| local-codemode | `local-codemode@wotjr1649` | [최신](https://github.com/wotjr1649/local-codemode/releases/latest) | [wotjr1649/local-codemode](https://github.com/wotjr1649/local-codemode) |
 
 설치되는 버전은 두 카탈로그가 가리키는 릴리스 태그입니다. Devflow 저장소의 기본 브랜치에는 다음 후보 변경이 포함될 수 있습니다.
 
@@ -29,6 +30,8 @@ codex plugin add devflow@wotjr1649
 새 세션에서 반영한다. Codex에서는 `/hooks`에서 설치한 플러그인의 훅을 검토하고 신뢰해야 실행된다.
 이전 `devflow@devflow` 설치가 있으면 새 설치와 훅 신뢰를 확인한 뒤 이전 항목을 비활성화한다.
 다른 플러그인을 함께 제거하지 않는다. devflow의 프로젝트 설정과 제한은 [README](https://github.com/wotjr1649/devflow#prerequisites-and-limits)를 따른다.
+
+local-codemode는 Windows 11 24H2 이상 x64 전용이다. 플러그인 훅이 태그에 고정된 릴리스의 실행 파일을 설치한다. 요건·제한·제거는 [README](https://github.com/wotjr1649/local-codemode#install-update-and-uninstall)를 따른다.
 
 ## 업데이트
 
@@ -71,6 +74,7 @@ checkout의 미커밋 변경이나 브랜치 분기로 pull이 거부되면 변�
    플러그인 매니페스트의 버전도 바뀌어야 Claude Code 캐시가 갱신된다. 버전을 catalog에 중복하지 않는다.
 3. `claude plugin validate .claude-plugin/marketplace.json`으로 검증하고 두 catalog의 플러그인 이름·저장소·태그 일치를 확인한다.
    새 태그가 실제 원격에 있으며 그 매니페스트 버전과 일치하는지 검사한다.
+   local-codemode는 태그의 `plugins/local-codemode/release.json`이 같은 버전과 그 릴리스 `SHA256SUMS`의 세 해시를 가리키는지도 확인한다.
 4. catalog를 commit·push하고 두 호스트에서 실제 원격 설치·업데이트와 설치 파일을 검증한다.
 
 태그·GitHub Release 게시만으로 이 catalog가 바뀌지는 않는다. catalog의 `main`을 갱신하고 플러그인 소스는 릴리스 태그로 고정한다.
