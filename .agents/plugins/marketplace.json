@@ -25,8 +25,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wotjr1649/membaton.git",
         "path": "plugin/codex",
-        "ref": "v0.24.0",
-        "sha": "7fb9b8f9bc37fe9186f99cbe5fab93d16a5e46de"
+        "ref": "v0.25.0",
+        "sha": "e9e2546bd76a98a0e3257e49423483ab7d7e5cb8"
       },
       "policy": {
         "installation": "AVAILABLE",
