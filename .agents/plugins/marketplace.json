@@ -40,8 +40,8 @@
         "source": "git-subdir",
         "url": "https://github.com/wotjr1649/local-codemode.git",
         "path": "plugins/local-codemode",
-        "ref": "v0.6.4",
-        "sha": "043a1d9144ed75fa9535d2c24ff82e9cfd59c153"
+        "ref": "v0.7.0",
+        "sha": "a151a1fc4ebb62c6b26550fdbb3aaa1b8b7b4971"
       },
       "policy": {
         "installation": "AVAILABLE",
